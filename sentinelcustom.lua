@@ -32,7 +32,6 @@ function Library:Window(title, icon)
     local Resize = Instance.new("ImageButton")
     local Cover = Instance.new("Frame")
     
-
     ui.Name = "ui"
     ui.Parent = game.CoreGui
     ui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
@@ -115,7 +114,7 @@ function Library:Window(title, icon)
     Logo.BackgroundTransparency = 1.000
     Logo.Position = UDim2.new(0, 4, 0.5, 0)
     Logo.Size = UDim2.new(0, 26, 0, 30)
-    Logo.Image = "http://www.roblox.com/asset/?id=" .. icon or "7755372427"
+    Logo.Image = "http://www.roblox.com/asset/?id=76075030885930"
     Logo.ImageColor3 = Color3.fromRGB(232, 17, 85)
     
     
