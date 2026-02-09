@@ -114,7 +114,7 @@ function Library:Window(title, icon)
     Logo.BackgroundTransparency = 1.000
     Logo.Position = UDim2.new(0, 4, 0.5, 0)
     Logo.Size = UDim2.new(0, 26, 0, 30)
-    Logo.Image = "http://www.roblox.com/asset/?id=76075030885930"
+    Logo.Image = "http://www.roblox.com/asset/?id=" .. icon
     Logo.ImageColor3 = Color3.fromRGB(232, 17, 85)
     
     
